@@ -12,6 +12,7 @@ No hard-coded dealership/inventory/vehicle URLs. **Zero LLM calls** — Playwrig
 ```bash
 npm install
 npm run dev
+npx playwright install --with-deps chromium
 ```
 Open [http://127.0.0.1:43123](http://127.0.0.1:43123).
 Uses system Google Chrome when available (`channel: "chrome"`). Headless Chromium alone is often blocked by dealer CDNs (Akamai 403 / “Too many requests”).
