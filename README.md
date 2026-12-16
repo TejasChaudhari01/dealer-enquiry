@@ -1,3 +1,4 @@
+# Tejas Chaudhari
 # Dealership inquiry CLI
 
 Given a dealership homepage URL, this tool:
